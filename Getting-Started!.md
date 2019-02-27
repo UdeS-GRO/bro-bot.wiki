@@ -7,3 +7,5 @@ We have follow this procedure for our Windows computers but it didn't work very 
 Because of this detail, we program only the OpenCr board with our Windows computer.
 
 Link to the step-by-step procedure (section 4) :http://emanual.robotis.com/docs/en/parts/controller/opencr10/
+
+## Configure the Pi to communicate from Serial Port
