@@ -1,7 +1,7 @@
 # Getting started
 The sections below will explained how to setup your computer and your Raspebery Pi to use and program properly the robot.
 
-#Software 
+# Software 
 
 ## IDE for the OpenCr
 The robotis web site has a very good step-by-step documentation of how to configure yout Arduino IDE to program the OpenCr. 
