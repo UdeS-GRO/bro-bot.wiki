@@ -38,7 +38,11 @@ You will also need a mini USB cable to program the Arduino. If you don't have on
 
 
 ## Connect everything!
+At first we follow the guide of [How to Mechatronics](https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/) to connect and use the nrfl24 to the Arduino Nano.
 
+Since our project also use multiple ADCs, the guide in the link above is not complete.The schematic of ourcircuit on the glove is in the [bro-bot/electrical hardware/transceiver_glove.fzz](https://github.com/tdumais23/bro-bot/blob/master/electrical%20hardware/transceiver_glove.fzz) directory. All the connexions are shown in the file.
+
+We used the color of the actual wires in the schematic on our project. We use stranded wires because the fingers are subject to motion. 
 
 ## Flash the Arduino Nano
 For this step, you will need a mini USB cable and the Arduino Nano.
