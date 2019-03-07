@@ -15,6 +15,8 @@ Link to the step-by-step procedure (section 4) :http://emanual.robotis.com/docs/
 ## Install Fritzing
 Fritzing is a easy-to-use software to design PCB board and have a nice graphical circuit designer. A lot of Arduino projects use that sofware to design electrical circuits. 
 
+Some circuits in this project are drawn in Fritzing so you will need to install it to read those files.
+
 To install it:
 1. Download the software for your computer operating system at that [link](http://fritzing.org/download/).
 
