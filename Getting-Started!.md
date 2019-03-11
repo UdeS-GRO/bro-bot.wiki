@@ -12,6 +12,10 @@ Link to the step-by-step procedure (section 4) :http://emanual.robotis.com/docs/
 
 ## Configure the Pi to communicate from Serial Port
 
+You must begin by enabling the serial protocol on your Raspberry Pi, you can find the steps on this link below : 
+
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/enabling-serial-console
+
 ## Install Fritzing
 Fritzing is a easy-to-use software to design PCB board and have a nice graphical circuit designer. A lot of Arduino projects use that sofware to design electrical circuits. 
 
