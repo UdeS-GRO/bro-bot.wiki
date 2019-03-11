@@ -37,8 +37,7 @@ If you want to build your own flex sensor:
 You will also need a mini USB cable to program the Arduino. If you don't have one, you buy one on [Amazon](https://www.amazon.com/UGREEN-Charging-Controller-Players-Receiver/dp/B00P0GI68M/ref=sr_1_1_sspa?keywords=mini+usb&qid=1551643547&s=electronics&sr=1-1-spons&psc=1).
 
 ## Flex sensor
-The flex sensors are based on the design of Will Donaldson - [instructables](https://www.instructables.com/id/Flex-Sensor-Glove/). Flex sensors can cost up to 12$ for 2.2", which is pretty expensive for this homemade project. Instead, with a piezoresitive material (it means that its resistance change if it's bended), such as velostat, it's possible to make a homemade flex sensor. 
-
+Flex sensors can cost up to 12$ for 2.2", which is pretty expensive for this homemade project. Instead, with a piezoresitive material (it means that its resistance change if it's bended), such as velostat, it's possible to make a homemade flex sensor. The flex sensors are based on the design of Will Donaldson - [instructables](https://www.instructables.com/id/Flex-Sensor-Glove/). Follow the instruction to create the flex sensor and implement the coding part. 
 
 ## Connect everything!
 At first we follow the guide of [How to Mechatronics](https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/) to connect and use the nrfl24 to the Arduino Nano.
