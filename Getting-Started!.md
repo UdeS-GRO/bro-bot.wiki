@@ -28,10 +28,11 @@ Here is how to write this rule:
 - enter command : sudo nano /etc/udev/rules.d/98-myOpenCR.rules
 - write:  SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", SYMLINK+="myOpenCR"
 _you can't copy/paste it. Just retype this_  
-insert image
+![Text in nano to create a symlink with udev rules](https://github.com/tdumais23/bro-bot/blob/master/UdevWiki.JPG)
 - CTRL + X to exit, CTRL + Y to save and enter
 - then restart udev in the terminal with : sudo /etc/init.d/udev restart
 - check yourself by going in the folder "rules.d" with the path: /etc/udev/rules.d. You should see your rule.
+![check the udev rule 98-myOpenCR.rules](https://github.com/tdumais23/bro-bot/blob/master/finalUdevPicture.PNG)
 - FINALLY, in your python code, use serial.Serial("/dev/myOpenCR",115200)
 
 If everything look good, but it still doesn't work, just restart your Pi and it should be alright.
