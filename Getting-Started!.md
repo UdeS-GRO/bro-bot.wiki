@@ -40,6 +40,9 @@ _you can't copy/paste it. Just retype this_
 If everything look good, but it still doesn't work, just restart your Pi and it should be alright.
 
 In summary, we wrote a rule that looks for the 2 attribute idVendor and idProduct and link the device with this ID to myOpenCR. We use nano to write the text because we find it simple, but you could use an other text editor like vim. Also, sudo means "superUser do" because you need to be the administrator to create these rules. Hence, it may be looking for your password the first time you use it.
+two links that help us to do this:
+https://askubuntu.com/questions/783357/create-a-symlink-in-dev-using-etc-udev-rules 
+https://unix.stackexchange.com/questions/81754/how-to-match-a-ttyusbx-device-to-a-usb-serial-device/81940
 
 ## Install Fritzing
 Fritzing is a easy-to-use software to design PCB board and have a nice graphical circuit designer. A lot of Arduino projects use that sofware to design electrical circuits. 
