@@ -27,7 +27,8 @@ Here is how to write this rule:
 - look for the id of the openCr with the command: lsusb. Usually it should be 0483 5740
 - enter command : sudo nano /etc/udev/rules.d/98-myOpenCR.rules
 - write:  SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", SYMLINK+="myOpenCR"
-_you can't copy/paste it.         Just retype this_  
+
+_you can't copy/paste it. Just retype this_  
 ![Text in nano to create a symlink with udev rules](https://github.com/tdumais23/bro-bot/blob/master/UdevWiki.JPG)
 - CTRL + X to exit, CTRL + Y to save and enter
 - then restart udev in the terminal with : sudo /etc/init.d/udev restart
