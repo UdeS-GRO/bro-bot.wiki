@@ -27,11 +27,12 @@ Here is how to write this rule:
 - look for the id of the openCr with the command: lsusb. Usually it should be 0483 5740
 - enter command : sudo nano /etc/udev/rules.d/98-myOpenCR.rules
 - write:  SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", SYMLINK+="myOpenCR"
-_you can't copy/paste it. Just retype this_  
+_you can't copy/paste it.         Just retype this_  
 ![Text in nano to create a symlink with udev rules](https://github.com/tdumais23/bro-bot/blob/master/UdevWiki.JPG)
 - CTRL + X to exit, CTRL + Y to save and enter
 - then restart udev in the terminal with : sudo /etc/init.d/udev restart
 - check yourself by going in the folder "rules.d" with the path: /etc/udev/rules.d. You should see your rule.
+
 ![check the udev rule 98-myOpenCR.rules](https://github.com/tdumais23/bro-bot/blob/master/finalUdevPicture.PNG)
 - FINALLY, in your python code, use serial.Serial("/dev/myOpenCR",115200)
 
