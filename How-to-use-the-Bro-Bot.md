@@ -37,16 +37,17 @@ With this section it's possible to control all three axis independently.
 
 With this section it's possible to chose in wich mode the fingers are controlled and send manual values to the fingers.
 
-**Finger sliders**: 
+**Finger sliders**: Change manually the value of the fingers from the GUI from 0 to 200 when in _Control with interface mode_
 
-**Checkbutton**: 
-1. 
+**Checkbutton**: These buttons is for switching between mode. The different modes are described below:
 
-2.
+1. **Control with interface**: The slider values from the GUI will be send over serial and control the angles of the fingers
 
-3.
+2. **Control with glovce**: The sliders dont affect the fingers and the OpenCr will listen for the glove command instead.
 
-4.
+3. **Lock position**: The OpenCr will stop changing the fingers values and let the fingers in their last position
+
+4. ** Torque off**: Each motor will no longer have torque so they could move freely
 
 
 
