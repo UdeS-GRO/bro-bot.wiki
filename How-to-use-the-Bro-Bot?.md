@@ -121,6 +121,24 @@ Multiple instructions can be used to control the robot:
 
 `torque_control_disable`: Disable the functionality discussed at `torque_control_enable`
 
+`zero joint_number`: Request the homing function of the motor specified by joint_number
+
+`speed joint_number speed_value`: Set the speed of the specified motor to the speed_value
+
+`rd joint_number name_of_register`: Print the register value specified by the name_of_register and by the specified motor
+
+`wd joint_number name_of_register value`: Write in the name_of_register of the joint_number motor the value.
+
+`Pos joint_number`: Print the actual position of the specified motor
+
+`Move joint_number`: Print if the specified joint is moving
+
+`Cur joint_number`: Print the actual current of the specified motor
+
+`Torq joint_number`: Print the actual torque of the specified motor
+
+`Vel joint_number`: Print the actual velocity of the specified motor
+
 
 
 
