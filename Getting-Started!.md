@@ -56,3 +56,10 @@ To install it:
 
 2. Follow the installation wizard
 
+
+## Import the Bro-bot repository
+On your Raspberry Pi terminal, go to your home directory:
+`cd `
+
+Import the repository
+`git clone https://github.com/tdumais23/bro-bot.git`
