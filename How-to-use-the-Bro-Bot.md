@@ -47,7 +47,43 @@ With this section it's possible to chose in wich mode the fingers are controlled
 
 3. **Lock position**: The OpenCr will stop changing the fingers values and let the fingers in their last position
 
-4. ** Torque off**: Each motor will no longer have torque so they could move freely
+4. **Torque off**: Each motor will no longer have torque so they could move freely
+
+
+## Routine section
+**ADD IMAGE HERE**
+
+This section is the equivalent of a teach pendant of a industrial arm. It's possible to run individual position command or play a routine. You have the freedom to make the routines you want!
+
+**UP**: Move the x in the routine text upward 
+
+**DOWN**: Move the x in the routine text downward
+
+**ADD**: Add the instruction in the litle entry below after the x in the routine text
+
+**ADD IMAGE HERE***
+
+**DELETE**: Delete the instruction with the x beside it in the routine text
+
+**REPLACE**: Replace the instruction with the x beside it with the instruction in the little entry below the routine text
+
+**PLAY**: Send all the instructions in the routine text from the top to the bottom. The possible instructions are listed at the end of this page
+
+**EXECUTE**: Send the instruction with the x beside it over serial
+
+**RECORD HAND**: Record the actual position of the fingers in a bloc in the routine text. If it's too long to receive the positions, nothing will be added.
+
+**RECORD ARM**: Record the actual position of the joints in a bloc in the routine text. If it's too long to receive the positions, nothing will be added.
+
+
+**LOOP**: If that checkbox is checked and when the play button will be pressed, the routine will run indefinitely. The loop can be stop by pressing the stop button or unchecking the loop checkbox
+
+**STOP**: Send the stop command over serial to stop all motors from moving and ends the active routine (it will stop sending commands until play is recalled)
+
+
+
+
+
 
 
 
