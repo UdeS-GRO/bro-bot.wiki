@@ -83,9 +83,7 @@ This section is the equivalent of a teach pendant of a industrial arm. It's poss
 # Instruction
 First of all, all instrcuction is send from the top to the bottom. Only each one instruction is send at the time except when there are between parenthesis
 
-`moveto 1 10
-
-moveto 2 20` 
+`moveto 1 10 moveto 2 20` 
 
 
 
