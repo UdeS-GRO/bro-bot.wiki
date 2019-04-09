@@ -92,6 +92,7 @@ Take a look at the next routine, the second instruction is sent after the first 
 ` moveto 2 20`
 
 In this second routine next routine, instead of only running the second instruction after the first, the whole bloc between the parenthesis is sent. Once the block finished, the last command is sent.
+
 `x  moveto 1 10` 
 
 ` (`
@@ -115,6 +116,10 @@ Multiple instructions can be used to control the robot:
 `stop`: Stop all motors
 
 `finger_mode mode`: Change the mode for controlling the fingers (LOCK, FREE, GUI, GLOVE). These modes are described in the section above. Exemple, control the fingers with the glove : ` finger_mode GLOVE`
+
+`torque_control_enable`: Enable the mode in wich the robot remove all torque from a motor when it detects an excessive force on it. Can be usefull to teach the robot with it like an admitance mode.
+
+`torque_control_disable`: Disable the functionality discussed at `torque_control_enable`
 
 
 
