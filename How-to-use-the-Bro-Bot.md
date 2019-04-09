@@ -80,7 +80,11 @@ This section is the equivalent of a teach pendant of a industrial arm. It's poss
 
 **STOP**: Send the stop command over serial to stop all motors from moving and ends the active routine (it will stop sending commands until play is recalled)
 
-# Instruction
+
+# Routine
+
+## Running structure
+
 First of all, all instrcuction is send from the top to the bottom. Only each one instruction is send at the time except when there are between parenthesis
 
 Take a look at the next routine, the second instruction is sent after the first one is completed.
@@ -89,11 +93,29 @@ Take a look at the next routine, the second instruction is sent after the first 
 
 In this second routine next routine, instead of only running the second instruction after the first, the whole bloc between the parenthesis is sent. Once the block finished, the last command is sent.
 `x  moveto 1 10` 
+
 ` (`
+
 ` moveto 2 20`
+
 ` moveto 1 10` 
+
 ` )`
+
 ` moveto 2 0`
+
+## Instructions
+
+Multiple instructions can be used to control the robot:
+
+**moveto joint_number angle_value**: Send a command to move the joint specified by the joint_number (1 to 3) with the angle value in degrees wanted. Example, move the first axis to the angle of 90 degrees :` moveto 1 90`
+
+**finger_move finger_number finger_value**: Move the finger specified by the finger_number(1 to 3) to an angle_value (0 to 180). Example, move the first finger to angle of 180: ` finger_move 1 180`
+
+**stop**: Stop all motors
+
+**finger_mode mode**: Change the mode for controlling the fingers (LOCK, FREE, GUI, GLOVE). These modes are described in the section above. Exemple, control the fingers with the glove : ` finger_mode GLOVE`
+
 
 
 
