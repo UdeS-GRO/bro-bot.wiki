@@ -108,13 +108,13 @@ In this second routine next routine, instead of only running the second instruct
 
 Multiple instructions can be used to control the robot:
 
-**moveto joint_number angle_value**: Send a command to move the joint specified by the joint_number (1 to 3) with the angle value in degrees wanted. Example, move the first axis to the angle of 90 degrees :` moveto 1 90`
+`moveto joint_number angle_value`: Send a command to move the joint specified by the joint_number (1 to 3) with the angle value in degrees wanted. Example, move the first axis to the angle of 90 degrees :` moveto 1 90`
 
-**finger_move finger_number finger_value**: Move the finger specified by the finger_number(1 to 3) to an angle_value (0 to 180). Example, move the first finger to angle of 180: ` finger_move 1 180`
+`finger_move finger_number finger_value`: Move the finger specified by the finger_number(1 to 3) to an angle_value (0 to 180). Example, move the first finger to angle of 180: ` finger_move 1 180`
 
-**stop**: Stop all motors
+`stop`: Stop all motors
 
-**finger_mode mode**: Change the mode for controlling the fingers (LOCK, FREE, GUI, GLOVE). These modes are described in the section above. Exemple, control the fingers with the glove : ` finger_mode GLOVE`
+`finger_mode mode`: Change the mode for controlling the fingers (LOCK, FREE, GUI, GLOVE). These modes are described in the section above. Exemple, control the fingers with the glove : ` finger_mode GLOVE`
 
 
 
