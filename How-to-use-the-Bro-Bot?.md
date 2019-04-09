@@ -95,7 +95,7 @@ Take a look at the next routine, the second instruction is sent after the first 
 `x  moveto 1 10` 
 ` moveto 2 20`
 
-In this second routine next routine, instead of only running the second instruction after the first, the whole bloc between the parenthesis is sent. Once the block finished, the last command is sent.
+In this second routine, instead of only running the second instruction after the first, the whole bloc between the parenthesis is sent. Once the block finished, the last command is sent.
 
 `x  moveto 1 10` 
 
