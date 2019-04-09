@@ -83,7 +83,17 @@ This section is the equivalent of a teach pendant of a industrial arm. It's poss
 # Instruction
 First of all, all instrcuction is send from the top to the bottom. Only each one instruction is send at the time except when there are between parenthesis
 
-`moveto 1 10 moveto 2 20` 
+Take a look at the next routine, the second instruction is sent after the first one is completed.
+`x  moveto 1 10` 
+` moveto 2 20`
+
+In this second routine next routine, instead of only running the second instruction after the first, the whole bloc between the parenthesis is sent. Once the block finished, the last command is sent.
+`x  moveto 1 10` 
+` (`
+` moveto 2 20`
+` moveto 1 10` 
+` )`
+` moveto 2 0`
 
 
 
