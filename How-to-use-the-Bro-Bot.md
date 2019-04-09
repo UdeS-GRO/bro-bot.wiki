@@ -80,7 +80,12 @@ This section is the equivalent of a teach pendant of a industrial arm. It's poss
 
 **STOP**: Send the stop command over serial to stop all motors from moving and ends the active routine (it will stop sending commands until play is recalled)
 
+# Instruction
+First of all, all instrcuction is send from the top to the bottom. Only each one instruction is send at the time except when there are between parenthesis
 
+`moveto 1 10
+
+moveto 2 20` 
 
 
 
