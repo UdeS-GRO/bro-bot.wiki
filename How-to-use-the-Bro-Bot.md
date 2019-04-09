@@ -6,12 +6,13 @@ To run the GUI, enter the next time in your Raspberry Pi terminal:
 `python /bro-bot/pi_interface/interface_pi.py`
 
 Once run, the GUI should appear:
-**ADD IMAG HERE**
+**ADD IMAGE HERE**
 
 The Gui is splited in 3 sections: the manual motor control section, the manual finger control section and the routine section.
 
 ## Manual motor control
-**ADD IMAG HERE**
+**ADD IMAGE HERE**
+
 With this section it's possible to control all three axis independently.
 
 **Motor entry**: You can write any number for each joint and send these values trough serial.`
@@ -29,4 +30,21 @@ With this section it's possible to control all three axis independently.
 **Homing**: Force the robot to go to its zero position
 
 **Droplist**: Select the motor or motors to wich the Homing function will apply
+
+
+## Manual finger control
+**ADD IMAGE HERE**
+
+With this section it's possible to chose in wich mode the fingers are controlled and send manual values to the fingers.
+
+**Finger sliders**: 
+
+**Checkbutton**: 
+1. 
+2.
+3.
+4.
+
+
+
 
