@@ -14,19 +14,19 @@ The Gui is splited in 3 sections: the manual motor control section, the manual f
 **ADD IMAG HERE**
 With this section it's possible to control all three axis independently.
 
-Motor entry: You can write any number for each joint and send these values trough serial.`
+**Motor entry**: You can write any number for each joint and send these values trough serial.`
 
-Arrows: These buttons increase or decrease the entry value by 10
+**Arrows**: These buttons increase or decrease the entry value by 10
 
-Close: Close the interface
+**Close**: Close the interface
 
-Reset: Set all entry values to 0
+**Reset**: Set all entry values to 0
 
-Send: Send all the actual entries over serial. All entries must have a value or the sent commands will be 0 for all motors
+**Send**: Send all the actual entries over serial. All entries must have a value or the sent commands will be 0 for all motors
 
-Automatic send: When checked, whenever you update a entry value with the arrows, that entry will be send over serial
+**Automatic send**: When checked, whenever you update a entry value with the arrows, that entry will be send over serial
 
-Homing: Force the robot to go to its zero position
+**Homing**: Force the robot to go to its zero position
 
-Droplist: Select the motor or motors to wich the Homing function will apply
+**Droplist**: Select the motor or motors to wich the Homing function will apply
 
