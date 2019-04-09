@@ -41,8 +41,11 @@ With this section it's possible to chose in wich mode the fingers are controlled
 
 **Checkbutton**: 
 1. 
+
 2.
+
 3.
+
 4.
 
 
