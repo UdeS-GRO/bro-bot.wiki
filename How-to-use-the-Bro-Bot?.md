@@ -6,12 +6,14 @@ To run the GUI, enter the next time in your Raspberry Pi terminal:
 `python /bro-bot/pi_interface/interface_pi.py`
 
 Once run, the GUI should appear:
-**ADD IMAGE HERE**
+
+![Graphical user interface](https://github.com/tdumais23/bro-bot/blob/master/image_wiki/gui.PNG)
 
 The Gui is splited in 3 sections: the manual motor control section, the manual finger control section and the routine section.
 
 ## Manual motor control
-**ADD IMAGE HERE**
+
+![Motor control section](https://github.com/tdumais23/bro-bot/blob/master/image_wiki/moteur_control.PNG)
 
 With this section it's possible to control all three axis independently.
 
@@ -33,7 +35,8 @@ With this section it's possible to control all three axis independently.
 
 
 ## Manual finger control
-**ADD IMAGE HERE**
+
+![Finger control section](https://github.com/tdumais23/bro-bot/blob/master/image_wiki/finger_control.PNG)
 
 With this section it's possible to chose in wich mode the fingers are controlled and send manual values to the fingers.
 
@@ -51,7 +54,8 @@ With this section it's possible to chose in wich mode the fingers are controlled
 
 
 ## Routine section
-**ADD IMAGE HERE**
+
+![Routine section](https://github.com/tdumais23/bro-bot/blob/master/image_wiki/routine_entry.PNG)
 
 This section is the equivalent of a teach pendant of a industrial arm. It's possible to run individual position command or play a routine. You have the freedom to make the routines you want!
 
@@ -61,7 +65,7 @@ This section is the equivalent of a teach pendant of a industrial arm. It's poss
 
 **ADD**: Add the instruction in the litle entry below after the x in the routine text
 
-**ADD IMAGE HERE***
+![Add command](https://github.com/tdumais23/bro-bot/blob/master/image_wiki/add_commande.PNG)
 
 **DELETE**: Delete the instruction with the x beside it in the routine text
 
