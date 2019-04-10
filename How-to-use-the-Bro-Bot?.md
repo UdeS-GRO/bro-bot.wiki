@@ -3,7 +3,7 @@ Once you have build the Bro-Bot arm and you have followed all the steps from the
 # Start the application
 To run the GUI, enter the next time in your Raspberry Pi terminal:
 
-`python /bro-bot/pi_interface/interface_pi.py`
+`python ~/bro-bot/Software/pi_interface/interface_pi.py`
 
 Once run, the GUI should appear:
 
