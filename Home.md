@@ -1,5 +1,5 @@
 ## Welcome to the bro-bot wiki!
-You should start with the [Getting started!](https://github.com/tdumais23/bro-bot/wiki/Getting-Started!) section to begin the project. 
+You should start with the [Getting started!](https://github.com/UdeS-GRO/S4H2019-bro-bot/wiki/Getting-Started!) section to begin the project. 
 
 What you should found in this wiki:
 * Software installations
